@@ -1,0 +1,25 @@
+{
+  "name": "Jungle 11 - Arcade Adventure",
+  "short_name": "Jungle 11",
+  "description": "Jeu d'arcade tactile Jungle 11 (v1.4) jouable en plein écran et hors-ligne.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#1f1412",
+  "theme_color": "#1b5e20",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
